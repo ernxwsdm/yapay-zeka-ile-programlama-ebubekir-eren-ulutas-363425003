@@ -1,0 +1,15 @@
+Yarı zamanlı personelin çalışma saatleri 09:00-13:00 arasındadır.
+Tam zamanlı personelin çalışma saatleri 08:30-17:30 arasındadır.
+Öğle arası dinlenme süresi tüm tam zamanlı personel için 12:30-13:30 saatleri arasındadır.
+Aylık puantaj kayıtları her ayın son iş günü mesai bitimine kadar İK portalına dijital olarak yüklenmelidir.
+Yıllık izin talepleri en az 5 iş günü önceden İK sistemi üzerinden bildirilmelidir.
+Personelin yıllık izin süresi kıdem yılına bakılmaksızın başlangıçta 20 iş günüdür.
+Sağlık raporları en geç 3 iş günü içinde İnsan Kaynakları birimine fiziksel veya dijital olarak teslim edilmelidir.
+Uzaktan çalışma talepleri için bağlı bulunulan birim yöneticisinin yazılı onayı gereklidir.
+Haftada en fazla 2 gün uzaktan çalışma modeli uygulanabilmektedir.
+Kullanıcı şifrelerinin ve erişim kartlarının başka personellerle paylaşılması kesinlikle yasaktır.
+Şirket tarafından tahsis edilen bilgisayar ve mobil cihazlara Bilgi İşlem onayı olmadan yetkisiz yazılım kurulamaz.
+Olası bilgi güvenliği ihlalleri veya şüpheli e-postalar derhal Bilgi İşlem birimine bildirilmelidir.
+Şirket içi eğitimlere katılım tüm personel için zorunludur ve eğitim saatleri mesaiden sayılır.
+Yurt içi ve yurt dışı seyahat harcamaları, seyahat dönüşünden itibaren en geç 7 iş günü içinde muhasebeye faturalandırılmalıdır.
+Acil durumlarda bina tahliyesi için belirlenen toplanma alanı A Blok önündeki açık otopark alanıdır.
